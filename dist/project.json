@@ -12,22 +12,22 @@
 		"properties": {
 			"here": {
 				"order": 0,
-				"text": "Chỉnh ngay tại đây (tắt để dùng Studio)",
+				"text": "ui_kc_use_these_settings_turn_off_to_use_studio",
 				"type": "bool",
 				"value": true
 			},
 			"look": {
 				"order": 1,
-				"text": "Phong cách",
+				"text": "ui_kc_look",
 				"type": "combo",
 				"value": "ink",
 				"options": [
 					{
-						"label": "3D thật",
+						"label": "ui_kc_realistic_3d",
 						"value": "real"
 					},
 					{
-						"label": "Hoạt hình trắng đen",
+						"label": "ui_kc_black_and_white_cartoon",
 						"value": "ink"
 					}
 				],
@@ -35,62 +35,62 @@
 			},
 			"face": {
 				"order": 2,
-				"text": "Mặt cười trên phím Space",
+				"text": "ui_kc_smiley_on_the_space_key",
 				"type": "bool",
 				"value": true,
 				"condition": "here.value == true && look.value == \"ink\""
 			},
 			"g3": {
 				"order": 3,
-				"text": "Keycap",
+				"text": "ui_kc_keycap",
 				"type": "group",
 				"value": "",
 				"condition": "here.value == true"
 			},
 			"theme": {
 				"order": 4,
-				"text": "Bộ màu",
+				"text": "ui_kc_color_set",
 				"type": "combo",
 				"value": "auto",
 				"options": [
 					{
-						"label": "Theo phong cách",
+						"label": "ui_kc_match_the_look",
 						"value": "auto"
 					},
 					{
-						"label": "F99 Pro đen hồng",
+						"label": "ui_kc_black_to_pink",
 						"value": "pro"
 					},
 					{
-						"label": "Trắng đen truyện tranh",
+						"label": "ui_kc_comic_black_and_white",
 						"value": "ink"
 					},
 					{
-						"label": "F99 trắng xám",
+						"label": "ui_kc_white_and_gray",
 						"value": "f99"
 					},
 					{
-						"label": "F99 xanh tím",
+						"label": "ui_kc_blue_and_purple",
 						"value": "blue"
 					},
 					{
-						"label": "Đen khói",
+						"label": "ui_kc_smoky_black",
 						"value": "night"
 					},
 					{
-						"label": "Matcha",
+						"label": "ui_kc_matcha",
 						"value": "matcha"
 					},
 					{
-						"label": "Sakura",
+						"label": "ui_kc_sakura",
 						"value": "sakura"
 					},
 					{
-						"label": "Máy tính cũ",
+						"label": "ui_kc_retro_computer",
 						"value": "retro"
 					},
 					{
-						"label": "Tự chọn màu",
+						"label": "ui_kc_custom_colors",
 						"value": "custom"
 					}
 				],
@@ -98,80 +98,80 @@
 			},
 			"row0": {
 				"order": 5,
-				"text": "Màu hàng 1",
+				"text": "ui_kc_row_1_color",
 				"type": "color",
 				"value": "0.1725 0.1686 0.1843",
 				"condition": "here.value == true && theme.value == \"custom\""
 			},
 			"row1": {
 				"order": 6,
-				"text": "Màu hàng 2",
+				"text": "ui_kc_row_2_color",
 				"type": "color",
 				"value": "0.2706 0.2667 0.2980",
 				"condition": "here.value == true && theme.value == \"custom\""
 			},
 			"row2": {
 				"order": 7,
-				"text": "Màu hàng 3",
+				"text": "ui_kc_row_3_color",
 				"type": "color",
 				"value": "0.2745 0.2392 0.2941",
 				"condition": "here.value == true && theme.value == \"custom\""
 			},
 			"row3": {
 				"order": 8,
-				"text": "Màu hàng 4",
+				"text": "ui_kc_row_4_color",
 				"type": "color",
 				"value": "0.6588 0.3725 0.4902",
 				"condition": "here.value == true && theme.value == \"custom\""
 			},
 			"row4": {
 				"order": 9,
-				"text": "Màu hàng 5",
+				"text": "ui_kc_row_5_color",
 				"type": "color",
 				"value": "0.8667 0.5961 0.6471",
 				"condition": "here.value == true && theme.value == \"custom\""
 			},
 			"row5": {
 				"order": 10,
-				"text": "Màu hàng 6",
+				"text": "ui_kc_row_6_color",
 				"type": "color",
 				"value": "0.8902 0.6980 0.7608",
 				"condition": "here.value == true && theme.value == \"custom\""
 			},
 			"legend": {
 				"order": 11,
-				"text": "Màu chữ",
+				"text": "ui_kc_legend_color",
 				"type": "color",
 				"value": "0.9490 0.9020 0.9176",
 				"condition": "here.value == true && theme.value == \"custom\""
 			},
 			"case": {
 				"order": 12,
-				"text": "Màu vỏ",
+				"text": "ui_kc_case_color",
 				"type": "color",
 				"value": "0.1686 0.1725 0.1843",
 				"condition": "here.value == true && theme.value == \"custom\""
 			},
 			"profile": {
 				"order": 13,
-				"text": "Dáng keycap",
+				"text": "ui_kc_keycap_shape",
 				"type": "combo",
 				"value": "cherry",
 				"options": [
 					{
-						"label": "Cherry (giống F99 Pro)",
+						"label": "ui_kc_cherry",
 						"value": "cherry"
 					},
 					{
-						"label": "OEM",
+						"label": "ui_kc_oem",
 						"value": "oem"
 					},
 					{
-						"label": "XDA phẳng",
+						"label": "ui_kc_xda_flat",
 						"value": "xda"
 					},
 					{
-						"label": "SA cao tròn",
+						"label": "ui_kc_sa_tall_round",
 						"value": "sa"
 					}
 				],
@@ -179,24 +179,24 @@
 			},
 			"surf": {
 				"order": 14,
-				"text": "Chất liệu",
+				"text": "ui_kc_material",
 				"type": "combo",
 				"value": "pbt",
 				"options": [
 					{
-						"label": "PBT nhám",
+						"label": "ui_kc_matte_pbt",
 						"value": "pbt"
 					},
 					{
-						"label": "ABS bóng",
+						"label": "ui_kc_glossy_abs",
 						"value": "abs"
 					},
 					{
-						"label": "Kim loại",
+						"label": "ui_kc_metal",
 						"value": "metal"
 					},
 					{
-						"label": "Pudding xuyên LED",
+						"label": "ui_kc_pudding_led_glows_through",
 						"value": "pudding"
 					}
 				],
@@ -204,24 +204,24 @@
 			},
 			"legendpos": {
 				"order": 15,
-				"text": "Vị trí chữ",
+				"text": "ui_kc_legend_position",
 				"type": "combo",
 				"value": "auto",
 				"options": [
 					{
-						"label": "Theo phong cách",
+						"label": "ui_kc_match_the_look",
 						"value": "auto"
 					},
 					{
-						"label": "Mép trước",
+						"label": "ui_kc_front_edge",
 						"value": "f"
 					},
 					{
-						"label": "Góc trên trái",
+						"label": "ui_kc_top_left",
 						"value": "tl"
 					},
 					{
-						"label": "Chính giữa",
+						"label": "ui_kc_center",
 						"value": "c"
 					}
 				],
@@ -229,7 +229,7 @@
 			},
 			"boardimg": {
 				"order": 16,
-				"text": "Ảnh phủ cả bộ keycap",
+				"text": "ui_kc_image_across_all_keycaps",
 				"type": "file",
 				"fileType": "image",
 				"value": "",
@@ -237,43 +237,43 @@
 			},
 			"g17": {
 				"order": 17,
-				"text": "Hiệu ứng khi nhấn",
+				"text": "ui_kc_key_press_effect",
 				"type": "group",
 				"value": "",
 				"condition": "here.value == true"
 			},
 			"vfx": {
 				"order": 18,
-				"text": "Kiểu",
+				"text": "ui_kc_style",
 				"type": "combo",
 				"value": "auto",
 				"options": [
 					{
-						"label": "Theo phong cách",
+						"label": "ui_kc_match_the_look",
 						"value": "auto"
 					},
 					{
-						"label": "Không",
+						"label": "ui_kc_none",
 						"value": "off"
 					},
 					{
-						"label": "Tia truyện tranh",
+						"label": "ui_kc_comic_rays",
 						"value": "pop"
 					},
 					{
-						"label": "Vòng sáng",
+						"label": "ui_kc_glow_ring",
 						"value": "ring"
 					},
 					{
-						"label": "Vòng sáng và tia",
+						"label": "ui_kc_glow_ring_and_sparks",
 						"value": "spark"
 					},
 					{
-						"label": "Cánh hoa bay",
+						"label": "ui_kc_flying_petals",
 						"value": "petal"
 					},
 					{
-						"label": "Bong bóng",
+						"label": "ui_kc_bubbles",
 						"value": "bubble"
 					}
 				],
@@ -281,14 +281,14 @@
 			},
 			"vfxcolor": {
 				"order": 19,
-				"text": "Màu",
+				"text": "ui_kc_color",
 				"type": "color",
 				"value": "1.0000 0.9020 0.8627",
 				"condition": "here.value == true && vfx.value != \"off\""
 			},
 			"vfxsize": {
 				"order": 20,
-				"text": "Độ bung (%)",
+				"text": "ui_kc_burst_size",
 				"type": "slider",
 				"min": 40,
 				"max": 200,
@@ -298,14 +298,14 @@
 			},
 			"push": {
 				"order": 21,
-				"text": "Phím kế bên nhún theo",
+				"text": "ui_kc_nearby_keys_bounce",
 				"type": "bool",
 				"value": true,
 				"condition": "here.value == true"
 			},
 			"glow": {
 				"order": 22,
-				"text": "Sáng quanh phím khi gõ (%)",
+				"text": "ui_kc_glow_around_pressed_keys",
 				"type": "slider",
 				"min": 0,
 				"max": 150,
@@ -315,31 +315,31 @@
 			},
 			"g23": {
 				"order": 23,
-				"text": "Nhạc",
+				"text": "ui_kc_music",
 				"type": "group",
 				"value": "",
 				"condition": "here.value == true"
 			},
 			"music": {
 				"order": 24,
-				"text": "Dải nhạc",
+				"text": "ui_kc_visualizer",
 				"type": "combo",
 				"value": "bars",
 				"options": [
 					{
-						"label": "Không",
+						"label": "ui_kc_none",
 						"value": "off"
 					},
 					{
-						"label": "Thanh nhạc",
+						"label": "ui_kc_bars",
 						"value": "bars"
 					},
 					{
-						"label": "Rừng thông",
+						"label": "ui_kc_pine_forest",
 						"value": "forest"
 					},
 					{
-						"label": "Sóng mềm",
+						"label": "ui_kc_soft_wave",
 						"value": "wave"
 					}
 				],
@@ -347,16 +347,16 @@
 			},
 			"musicpos": {
 				"order": 25,
-				"text": "Vị trí",
+				"text": "ui_kc_position",
 				"type": "combo",
 				"value": "top",
 				"options": [
 					{
-						"label": "Trên bàn phím",
+						"label": "ui_kc_above_the_keyboard",
 						"value": "top"
 					},
 					{
-						"label": "Dưới bàn phím",
+						"label": "ui_kc_below_the_keyboard",
 						"value": "bottom"
 					}
 				],
@@ -364,7 +364,7 @@
 			},
 			"musicsize": {
 				"order": 26,
-				"text": "Độ cao (%)",
+				"text": "ui_kc_height",
 				"type": "slider",
 				"min": 30,
 				"max": 100,
@@ -374,47 +374,47 @@
 			},
 			"g27": {
 				"order": 27,
-				"text": "Đèn nền",
+				"text": "ui_kc_backlight",
 				"type": "group",
 				"value": "",
 				"condition": "here.value == true"
 			},
 			"led": {
 				"order": 28,
-				"text": "Kiểu",
+				"text": "ui_kc_style",
 				"type": "combo",
 				"value": "react",
 				"options": [
 					{
-						"label": "Tắt",
+						"label": "ui_kc_off",
 						"value": "off"
 					},
 					{
-						"label": "Một màu",
+						"label": "ui_kc_single_color",
 						"value": "static"
 					},
 					{
-						"label": "Hai màu",
+						"label": "ui_kc_two_colors",
 						"value": "gradient"
 					},
 					{
-						"label": "Sáng phím vừa gõ",
+						"label": "ui_kc_light_up_pressed_keys",
 						"value": "react"
 					},
 					{
-						"label": "Gợn sóng khi gõ",
+						"label": "ui_kc_ripple_on_key_press",
 						"value": "ripple"
 					},
 					{
-						"label": "Nhịp thở",
+						"label": "ui_kc_breathing",
 						"value": "breath"
 					},
 					{
-						"label": "Cầu vồng chạy",
+						"label": "ui_kc_rainbow_wave",
 						"value": "wave"
 					},
 					{
-						"label": "Theo nhạc",
+						"label": "ui_kc_react_to_music",
 						"value": "audio"
 					}
 				],
@@ -422,21 +422,21 @@
 			},
 			"led1": {
 				"order": 29,
-				"text": "Màu 1",
+				"text": "ui_kc_color_1",
 				"type": "color",
 				"value": "1.0000 0.8275 0.7686",
 				"condition": "here.value == true && led.value != \"off\""
 			},
 			"led2": {
 				"order": 30,
-				"text": "Màu 2",
+				"text": "ui_kc_color_2",
 				"type": "color",
 				"value": "1.0000 0.7529 0.8000",
 				"condition": "here.value == true && led.value != \"off\""
 			},
 			"ledb": {
 				"order": 31,
-				"text": "Độ sáng (%)",
+				"text": "ui_kc_brightness",
 				"type": "slider",
 				"min": 0,
 				"max": 250,
@@ -446,74 +446,74 @@
 			},
 			"rain": {
 				"order": 32,
-				"text": "Nền cầu vồng",
+				"text": "ui_kc_rainbow_base",
 				"type": "bool",
 				"value": false,
 				"condition": "here.value == true && led.value != \"off\""
 			},
 			"g33": {
 				"order": 33,
-				"text": "Keycap nhân vật",
+				"text": "ui_kc_character_keycaps",
 				"type": "group",
 				"value": "",
 				"condition": "here.value == true"
 			},
 			"kescape": {
 				"order": 34,
-				"text": "Phím Esc",
+				"text": "ui_kc_esc_key",
 				"type": "combo",
 				"value": "none",
 				"options": [
 					{
-						"label": "Không",
+						"label": "ui_kc_none",
 						"value": "none"
 					},
 					{
-						"label": "Chân mèo",
+						"label": "ui_kc_cat_paw",
 						"value": "paw"
 					},
 					{
-						"label": "Vịt vàng",
+						"label": "ui_kc_yellow_duck",
 						"value": "duck"
 					},
 					{
-						"label": "Nấm đỏ",
+						"label": "ui_kc_red_mushroom",
 						"value": "mushroom"
 					},
 					{
-						"label": "Xương rồng",
+						"label": "ui_kc_cactus",
 						"value": "cactus"
 					},
 					{
-						"label": "Hành tinh",
+						"label": "ui_kc_planet",
 						"value": "planet"
 					},
 					{
-						"label": "Trái tim",
+						"label": "ui_kc_heart",
 						"value": "heart"
 					},
 					{
-						"label": "Ma nhỏ",
+						"label": "ui_kc_little_ghost",
 						"value": "ghost"
 					},
 					{
-						"label": "Slime",
+						"label": "ui_kc_slime",
 						"value": "slime"
 					},
 					{
-						"label": "Donut",
+						"label": "ui_kc_donut",
 						"value": "donut"
 					},
 					{
-						"label": "Mèo đen",
+						"label": "ui_kc_black_cat",
 						"value": "cat"
 					},
 					{
-						"label": "Ảnh của bạn, khối 3D",
+						"label": "ui_kc_your_image_3d_shape",
 						"value": "puff"
 					},
 					{
-						"label": "Ảnh của bạn, in phẳng",
+						"label": "ui_kc_your_image_flat_print",
 						"value": "print"
 					}
 				],
@@ -521,7 +521,7 @@
 			},
 			"kescapeimg": {
 				"order": 35,
-				"text": "Ảnh cho phím Esc",
+				"text": "ui_kc_image_for_the_esc_key",
 				"type": "file",
 				"fileType": "image",
 				"value": "",
@@ -529,60 +529,60 @@
 			},
 			"kf1": {
 				"order": 36,
-				"text": "Phím F1",
+				"text": "ui_kc_f1_key",
 				"type": "combo",
 				"value": "none",
 				"options": [
 					{
-						"label": "Không",
+						"label": "ui_kc_none",
 						"value": "none"
 					},
 					{
-						"label": "Chân mèo",
+						"label": "ui_kc_cat_paw",
 						"value": "paw"
 					},
 					{
-						"label": "Vịt vàng",
+						"label": "ui_kc_yellow_duck",
 						"value": "duck"
 					},
 					{
-						"label": "Nấm đỏ",
+						"label": "ui_kc_red_mushroom",
 						"value": "mushroom"
 					},
 					{
-						"label": "Xương rồng",
+						"label": "ui_kc_cactus",
 						"value": "cactus"
 					},
 					{
-						"label": "Hành tinh",
+						"label": "ui_kc_planet",
 						"value": "planet"
 					},
 					{
-						"label": "Trái tim",
+						"label": "ui_kc_heart",
 						"value": "heart"
 					},
 					{
-						"label": "Ma nhỏ",
+						"label": "ui_kc_little_ghost",
 						"value": "ghost"
 					},
 					{
-						"label": "Slime",
+						"label": "ui_kc_slime",
 						"value": "slime"
 					},
 					{
-						"label": "Donut",
+						"label": "ui_kc_donut",
 						"value": "donut"
 					},
 					{
-						"label": "Mèo đen",
+						"label": "ui_kc_black_cat",
 						"value": "cat"
 					},
 					{
-						"label": "Ảnh của bạn, khối 3D",
+						"label": "ui_kc_your_image_3d_shape",
 						"value": "puff"
 					},
 					{
-						"label": "Ảnh của bạn, in phẳng",
+						"label": "ui_kc_your_image_flat_print",
 						"value": "print"
 					}
 				],
@@ -590,7 +590,7 @@
 			},
 			"kf1img": {
 				"order": 37,
-				"text": "Ảnh cho phím F1",
+				"text": "ui_kc_image_for_the_f1_key",
 				"type": "file",
 				"fileType": "image",
 				"value": "",
@@ -598,60 +598,60 @@
 			},
 			"kf2": {
 				"order": 38,
-				"text": "Phím F2",
+				"text": "ui_kc_f2_key",
 				"type": "combo",
 				"value": "none",
 				"options": [
 					{
-						"label": "Không",
+						"label": "ui_kc_none",
 						"value": "none"
 					},
 					{
-						"label": "Chân mèo",
+						"label": "ui_kc_cat_paw",
 						"value": "paw"
 					},
 					{
-						"label": "Vịt vàng",
+						"label": "ui_kc_yellow_duck",
 						"value": "duck"
 					},
 					{
-						"label": "Nấm đỏ",
+						"label": "ui_kc_red_mushroom",
 						"value": "mushroom"
 					},
 					{
-						"label": "Xương rồng",
+						"label": "ui_kc_cactus",
 						"value": "cactus"
 					},
 					{
-						"label": "Hành tinh",
+						"label": "ui_kc_planet",
 						"value": "planet"
 					},
 					{
-						"label": "Trái tim",
+						"label": "ui_kc_heart",
 						"value": "heart"
 					},
 					{
-						"label": "Ma nhỏ",
+						"label": "ui_kc_little_ghost",
 						"value": "ghost"
 					},
 					{
-						"label": "Slime",
+						"label": "ui_kc_slime",
 						"value": "slime"
 					},
 					{
-						"label": "Donut",
+						"label": "ui_kc_donut",
 						"value": "donut"
 					},
 					{
-						"label": "Mèo đen",
+						"label": "ui_kc_black_cat",
 						"value": "cat"
 					},
 					{
-						"label": "Ảnh của bạn, khối 3D",
+						"label": "ui_kc_your_image_3d_shape",
 						"value": "puff"
 					},
 					{
-						"label": "Ảnh của bạn, in phẳng",
+						"label": "ui_kc_your_image_flat_print",
 						"value": "print"
 					}
 				],
@@ -659,7 +659,7 @@
 			},
 			"kf2img": {
 				"order": 39,
-				"text": "Ảnh cho phím F2",
+				"text": "ui_kc_image_for_the_f2_key",
 				"type": "file",
 				"fileType": "image",
 				"value": "",
@@ -667,60 +667,60 @@
 			},
 			"kf3": {
 				"order": 40,
-				"text": "Phím F3",
+				"text": "ui_kc_f3_key",
 				"type": "combo",
 				"value": "none",
 				"options": [
 					{
-						"label": "Không",
+						"label": "ui_kc_none",
 						"value": "none"
 					},
 					{
-						"label": "Chân mèo",
+						"label": "ui_kc_cat_paw",
 						"value": "paw"
 					},
 					{
-						"label": "Vịt vàng",
+						"label": "ui_kc_yellow_duck",
 						"value": "duck"
 					},
 					{
-						"label": "Nấm đỏ",
+						"label": "ui_kc_red_mushroom",
 						"value": "mushroom"
 					},
 					{
-						"label": "Xương rồng",
+						"label": "ui_kc_cactus",
 						"value": "cactus"
 					},
 					{
-						"label": "Hành tinh",
+						"label": "ui_kc_planet",
 						"value": "planet"
 					},
 					{
-						"label": "Trái tim",
+						"label": "ui_kc_heart",
 						"value": "heart"
 					},
 					{
-						"label": "Ma nhỏ",
+						"label": "ui_kc_little_ghost",
 						"value": "ghost"
 					},
 					{
-						"label": "Slime",
+						"label": "ui_kc_slime",
 						"value": "slime"
 					},
 					{
-						"label": "Donut",
+						"label": "ui_kc_donut",
 						"value": "donut"
 					},
 					{
-						"label": "Mèo đen",
+						"label": "ui_kc_black_cat",
 						"value": "cat"
 					},
 					{
-						"label": "Ảnh của bạn, khối 3D",
+						"label": "ui_kc_your_image_3d_shape",
 						"value": "puff"
 					},
 					{
-						"label": "Ảnh của bạn, in phẳng",
+						"label": "ui_kc_your_image_flat_print",
 						"value": "print"
 					}
 				],
@@ -728,7 +728,7 @@
 			},
 			"kf3img": {
 				"order": 41,
-				"text": "Ảnh cho phím F3",
+				"text": "ui_kc_image_for_the_f3_key",
 				"type": "file",
 				"fileType": "image",
 				"value": "",
@@ -736,60 +736,60 @@
 			},
 			"kf4": {
 				"order": 42,
-				"text": "Phím F4",
+				"text": "ui_kc_f4_key",
 				"type": "combo",
 				"value": "none",
 				"options": [
 					{
-						"label": "Không",
+						"label": "ui_kc_none",
 						"value": "none"
 					},
 					{
-						"label": "Chân mèo",
+						"label": "ui_kc_cat_paw",
 						"value": "paw"
 					},
 					{
-						"label": "Vịt vàng",
+						"label": "ui_kc_yellow_duck",
 						"value": "duck"
 					},
 					{
-						"label": "Nấm đỏ",
+						"label": "ui_kc_red_mushroom",
 						"value": "mushroom"
 					},
 					{
-						"label": "Xương rồng",
+						"label": "ui_kc_cactus",
 						"value": "cactus"
 					},
 					{
-						"label": "Hành tinh",
+						"label": "ui_kc_planet",
 						"value": "planet"
 					},
 					{
-						"label": "Trái tim",
+						"label": "ui_kc_heart",
 						"value": "heart"
 					},
 					{
-						"label": "Ma nhỏ",
+						"label": "ui_kc_little_ghost",
 						"value": "ghost"
 					},
 					{
-						"label": "Slime",
+						"label": "ui_kc_slime",
 						"value": "slime"
 					},
 					{
-						"label": "Donut",
+						"label": "ui_kc_donut",
 						"value": "donut"
 					},
 					{
-						"label": "Mèo đen",
+						"label": "ui_kc_black_cat",
 						"value": "cat"
 					},
 					{
-						"label": "Ảnh của bạn, khối 3D",
+						"label": "ui_kc_your_image_3d_shape",
 						"value": "puff"
 					},
 					{
-						"label": "Ảnh của bạn, in phẳng",
+						"label": "ui_kc_your_image_flat_print",
 						"value": "print"
 					}
 				],
@@ -797,7 +797,7 @@
 			},
 			"kf4img": {
 				"order": 43,
-				"text": "Ảnh cho phím F4",
+				"text": "ui_kc_image_for_the_f4_key",
 				"type": "file",
 				"fileType": "image",
 				"value": "",
@@ -805,60 +805,60 @@
 			},
 			"kdelete": {
 				"order": 44,
-				"text": "Phím Delete",
+				"text": "ui_kc_delete_key",
 				"type": "combo",
 				"value": "none",
 				"options": [
 					{
-						"label": "Không",
+						"label": "ui_kc_none",
 						"value": "none"
 					},
 					{
-						"label": "Chân mèo",
+						"label": "ui_kc_cat_paw",
 						"value": "paw"
 					},
 					{
-						"label": "Vịt vàng",
+						"label": "ui_kc_yellow_duck",
 						"value": "duck"
 					},
 					{
-						"label": "Nấm đỏ",
+						"label": "ui_kc_red_mushroom",
 						"value": "mushroom"
 					},
 					{
-						"label": "Xương rồng",
+						"label": "ui_kc_cactus",
 						"value": "cactus"
 					},
 					{
-						"label": "Hành tinh",
+						"label": "ui_kc_planet",
 						"value": "planet"
 					},
 					{
-						"label": "Trái tim",
+						"label": "ui_kc_heart",
 						"value": "heart"
 					},
 					{
-						"label": "Ma nhỏ",
+						"label": "ui_kc_little_ghost",
 						"value": "ghost"
 					},
 					{
-						"label": "Slime",
+						"label": "ui_kc_slime",
 						"value": "slime"
 					},
 					{
-						"label": "Donut",
+						"label": "ui_kc_donut",
 						"value": "donut"
 					},
 					{
-						"label": "Mèo đen",
+						"label": "ui_kc_black_cat",
 						"value": "cat"
 					},
 					{
-						"label": "Ảnh của bạn, khối 3D",
+						"label": "ui_kc_your_image_3d_shape",
 						"value": "puff"
 					},
 					{
-						"label": "Ảnh của bạn, in phẳng",
+						"label": "ui_kc_your_image_flat_print",
 						"value": "print"
 					}
 				],
@@ -866,7 +866,7 @@
 			},
 			"kdeleteimg": {
 				"order": 45,
-				"text": "Ảnh cho phím Delete",
+				"text": "ui_kc_image_for_the_delete_key",
 				"type": "file",
 				"fileType": "image",
 				"value": "",
@@ -874,60 +874,60 @@
 			},
 			"kenter": {
 				"order": 46,
-				"text": "Phím Enter",
+				"text": "ui_kc_enter_key",
 				"type": "combo",
 				"value": "none",
 				"options": [
 					{
-						"label": "Không",
+						"label": "ui_kc_none",
 						"value": "none"
 					},
 					{
-						"label": "Chân mèo",
+						"label": "ui_kc_cat_paw",
 						"value": "paw"
 					},
 					{
-						"label": "Vịt vàng",
+						"label": "ui_kc_yellow_duck",
 						"value": "duck"
 					},
 					{
-						"label": "Nấm đỏ",
+						"label": "ui_kc_red_mushroom",
 						"value": "mushroom"
 					},
 					{
-						"label": "Xương rồng",
+						"label": "ui_kc_cactus",
 						"value": "cactus"
 					},
 					{
-						"label": "Hành tinh",
+						"label": "ui_kc_planet",
 						"value": "planet"
 					},
 					{
-						"label": "Trái tim",
+						"label": "ui_kc_heart",
 						"value": "heart"
 					},
 					{
-						"label": "Ma nhỏ",
+						"label": "ui_kc_little_ghost",
 						"value": "ghost"
 					},
 					{
-						"label": "Slime",
+						"label": "ui_kc_slime",
 						"value": "slime"
 					},
 					{
-						"label": "Donut",
+						"label": "ui_kc_donut",
 						"value": "donut"
 					},
 					{
-						"label": "Mèo đen",
+						"label": "ui_kc_black_cat",
 						"value": "cat"
 					},
 					{
-						"label": "Ảnh của bạn, khối 3D",
+						"label": "ui_kc_your_image_3d_shape",
 						"value": "puff"
 					},
 					{
-						"label": "Ảnh của bạn, in phẳng",
+						"label": "ui_kc_your_image_flat_print",
 						"value": "print"
 					}
 				],
@@ -935,7 +935,7 @@
 			},
 			"kenterimg": {
 				"order": 47,
-				"text": "Ảnh cho phím Enter",
+				"text": "ui_kc_image_for_the_enter_key",
 				"type": "file",
 				"fileType": "image",
 				"value": "",
@@ -943,60 +943,60 @@
 			},
 			"kspace": {
 				"order": 48,
-				"text": "Phím Space",
+				"text": "ui_kc_space_key",
 				"type": "combo",
 				"value": "none",
 				"options": [
 					{
-						"label": "Không",
+						"label": "ui_kc_none",
 						"value": "none"
 					},
 					{
-						"label": "Chân mèo",
+						"label": "ui_kc_cat_paw",
 						"value": "paw"
 					},
 					{
-						"label": "Vịt vàng",
+						"label": "ui_kc_yellow_duck",
 						"value": "duck"
 					},
 					{
-						"label": "Nấm đỏ",
+						"label": "ui_kc_red_mushroom",
 						"value": "mushroom"
 					},
 					{
-						"label": "Xương rồng",
+						"label": "ui_kc_cactus",
 						"value": "cactus"
 					},
 					{
-						"label": "Hành tinh",
+						"label": "ui_kc_planet",
 						"value": "planet"
 					},
 					{
-						"label": "Trái tim",
+						"label": "ui_kc_heart",
 						"value": "heart"
 					},
 					{
-						"label": "Ma nhỏ",
+						"label": "ui_kc_little_ghost",
 						"value": "ghost"
 					},
 					{
-						"label": "Slime",
+						"label": "ui_kc_slime",
 						"value": "slime"
 					},
 					{
-						"label": "Donut",
+						"label": "ui_kc_donut",
 						"value": "donut"
 					},
 					{
-						"label": "Mèo đen",
+						"label": "ui_kc_black_cat",
 						"value": "cat"
 					},
 					{
-						"label": "Ảnh của bạn, khối 3D",
+						"label": "ui_kc_your_image_3d_shape",
 						"value": "puff"
 					},
 					{
-						"label": "Ảnh của bạn, in phẳng",
+						"label": "ui_kc_your_image_flat_print",
 						"value": "print"
 					}
 				],
@@ -1004,7 +1004,7 @@
 			},
 			"kspaceimg": {
 				"order": 49,
-				"text": "Ảnh cho phím Space",
+				"text": "ui_kc_image_for_the_space_key",
 				"type": "file",
 				"fileType": "image",
 				"value": "",
@@ -1012,27 +1012,27 @@
 			},
 			"g50": {
 				"order": 50,
-				"text": "Vị trí",
+				"text": "ui_kc_position",
 				"type": "group",
 				"value": "",
 				"condition": "here.value == true"
 			},
 			"layout": {
 				"order": 51,
-				"text": "Vị trí bàn phím",
+				"text": "ui_kc_keyboard_position",
 				"type": "combo",
 				"value": "right",
 				"options": [
 					{
-						"label": "Bên phải, chừa chỗ icon bên trái",
+						"label": "ui_kc_right_room_for_icons_on_the_left",
 						"value": "right"
 					},
 					{
-						"label": "Chính giữa",
+						"label": "ui_kc_center",
 						"value": "center"
 					},
 					{
-						"label": "Bên trái, chừa chỗ icon bên phải",
+						"label": "ui_kc_left_room_for_icons_on_the_right",
 						"value": "left"
 					}
 				],
@@ -1040,7 +1040,7 @@
 			},
 			"zoom": {
 				"order": 52,
-				"text": "Phóng (%)",
+				"text": "ui_kc_zoom",
 				"type": "slider",
 				"min": 40,
 				"max": 250,
@@ -1050,7 +1050,7 @@
 			},
 			"posx": {
 				"order": 53,
-				"text": "Dời ngang",
+				"text": "ui_kc_move_horizontally",
 				"type": "slider",
 				"min": -60,
 				"max": 60,
@@ -1060,7 +1060,7 @@
 			},
 			"posy": {
 				"order": 54,
-				"text": "Dời dọc",
+				"text": "ui_kc_move_vertically",
 				"type": "slider",
 				"min": -60,
 				"max": 60,
@@ -1070,21 +1070,21 @@
 			},
 			"g55": {
 				"order": 55,
-				"text": "Nghiêng và xoay bàn phím",
+				"text": "ui_kc_tilt_and_rotate_the_keyboard",
 				"type": "group",
 				"value": "",
 				"condition": "here.value == true"
 			},
 			"drag": {
 				"order": 56,
-				"text": "Kéo chuột lên bàn phím để nghiêng",
+				"text": "ui_kc_drag_the_keyboard_to_tilt_it",
 				"type": "bool",
 				"value": true,
 				"condition": "here.value == true"
 			},
 			"tilt": {
 				"order": 57,
-				"text": "Ngửa ra sau / chúi tới",
+				"text": "ui_kc_tilt_back_forward",
 				"type": "slider",
 				"min": -65,
 				"max": 65,
@@ -1094,7 +1094,7 @@
 			},
 			"lean": {
 				"order": 58,
-				"text": "Nghiêng trái / phải",
+				"text": "ui_kc_tilt_left_right",
 				"type": "slider",
 				"min": -65,
 				"max": 65,
@@ -1104,7 +1104,7 @@
 			},
 			"spin": {
 				"order": 59,
-				"text": "Xoay tròn",
+				"text": "ui_kc_rotate",
 				"type": "slider",
 				"min": -180,
 				"max": 180,
@@ -1114,47 +1114,47 @@
 			},
 			"g60": {
 				"order": 60,
-				"text": "Nền",
+				"text": "ui_kc_background",
 				"type": "group",
 				"value": "",
 				"condition": "here.value == true"
 			},
 			"bg": {
 				"order": 61,
-				"text": "Nền",
+				"text": "ui_kc_background",
 				"type": "combo",
 				"value": "auto",
 				"options": [
 					{
-						"label": "Theo phong cách",
+						"label": "ui_kc_match_the_look",
 						"value": "auto"
 					},
 					{
-						"label": "Truyện tranh tối",
+						"label": "ui_kc_dark_comic",
 						"value": "ink"
 					},
 					{
-						"label": "Truyện tranh giấy sáng",
+						"label": "ui_kc_light_comic_paper",
 						"value": "paper"
 					},
 					{
-						"label": "Mận chiều",
+						"label": "ui_kc_dusk_plum",
 						"value": "plum"
 					},
 					{
-						"label": "Xanh đêm",
+						"label": "ui_kc_night_blue",
 						"value": "navy"
 					},
 					{
-						"label": "Rêu trầm",
+						"label": "ui_kc_deep_moss",
 						"value": "moss"
 					},
 					{
-						"label": "Than khói",
+						"label": "ui_kc_charcoal",
 						"value": "smoke"
 					},
 					{
-						"label": "Mặt bàn vải (cũ)",
+						"label": "ui_kc_fabric_desk",
 						"value": "desk"
 					}
 				],
@@ -1162,14 +1162,14 @@
 			},
 			"desk": {
 				"order": 62,
-				"text": "Màu mặt bàn",
+				"text": "ui_kc_desk_color",
 				"type": "color",
 				"value": "0.8510 0.8314 0.8275",
 				"condition": "here.value == true && bg.value == \"desk\""
 			},
 			"deskimg": {
 				"order": 63,
-				"text": "Ảnh nền của bạn",
+				"text": "ui_kc_your_background_image",
 				"type": "file",
 				"fileType": "image",
 				"value": "",
@@ -1177,20 +1177,20 @@
 			},
 			"cable": {
 				"order": 64,
-				"text": "Hiện dây",
+				"text": "ui_kc_show_cable",
 				"type": "bool",
 				"value": false,
 				"condition": "here.value == true"
 			},
 			"gperf": {
 				"order": 65,
-				"text": "Hiệu năng",
+				"text": "ui_kc_performance",
 				"type": "group",
 				"value": ""
 			},
 			"fpslimit": {
 				"order": 66,
-				"text": "FPS tối đa khi gõ",
+				"text": "ui_kc_max_fps_while_typing",
 				"type": "slider",
 				"min": 30,
 				"max": 165,
@@ -1199,7 +1199,7 @@
 			},
 			"renderscale": {
 				"order": 67,
-				"text": "Độ nét (%)",
+				"text": "ui_kc_render_scale",
 				"type": "slider",
 				"min": 50,
 				"max": 150,
@@ -1208,9 +1208,273 @@
 			},
 			"shadows": {
 				"order": 68,
-				"text": "Đổ bóng",
+				"text": "ui_kc_shadows",
 				"type": "bool",
 				"value": true
+			}
+		},
+		"localization": {
+			"en-us": {
+				"ui_kc_use_these_settings_turn_off_to_use_studio": "Use these settings (turn off to use Studio)",
+				"ui_kc_look": "Look",
+				"ui_kc_realistic_3d": "Realistic 3D",
+				"ui_kc_black_and_white_cartoon": "Black and white cartoon",
+				"ui_kc_smiley_on_the_space_key": "Smiley on the Space key",
+				"ui_kc_keycap": "Keycap",
+				"ui_kc_color_set": "Color set",
+				"ui_kc_match_the_look": "Match the look",
+				"ui_kc_black_to_pink": "Black to pink",
+				"ui_kc_comic_black_and_white": "Comic black and white",
+				"ui_kc_white_and_gray": "White and gray",
+				"ui_kc_blue_and_purple": "Blue and purple",
+				"ui_kc_smoky_black": "Smoky black",
+				"ui_kc_matcha": "Matcha",
+				"ui_kc_sakura": "Sakura",
+				"ui_kc_retro_computer": "Retro computer",
+				"ui_kc_custom_colors": "Custom colors",
+				"ui_kc_row_1_color": "Row 1 color",
+				"ui_kc_row_2_color": "Row 2 color",
+				"ui_kc_row_3_color": "Row 3 color",
+				"ui_kc_row_4_color": "Row 4 color",
+				"ui_kc_row_5_color": "Row 5 color",
+				"ui_kc_row_6_color": "Row 6 color",
+				"ui_kc_legend_color": "Legend color",
+				"ui_kc_case_color": "Case color",
+				"ui_kc_keycap_shape": "Keycap shape",
+				"ui_kc_cherry": "Cherry",
+				"ui_kc_oem": "OEM",
+				"ui_kc_xda_flat": "XDA (flat)",
+				"ui_kc_sa_tall_round": "SA (tall, round)",
+				"ui_kc_material": "Material",
+				"ui_kc_matte_pbt": "Matte PBT",
+				"ui_kc_glossy_abs": "Glossy ABS",
+				"ui_kc_metal": "Metal",
+				"ui_kc_pudding_led_glows_through": "Pudding (LED glows through)",
+				"ui_kc_legend_position": "Legend position",
+				"ui_kc_front_edge": "Front edge",
+				"ui_kc_top_left": "Top left",
+				"ui_kc_center": "Center",
+				"ui_kc_image_across_all_keycaps": "Image across all keycaps",
+				"ui_kc_key_press_effect": "Key press effect",
+				"ui_kc_style": "Style",
+				"ui_kc_none": "None",
+				"ui_kc_comic_rays": "Comic rays",
+				"ui_kc_glow_ring": "Glow ring",
+				"ui_kc_glow_ring_and_sparks": "Glow ring and sparks",
+				"ui_kc_flying_petals": "Flying petals",
+				"ui_kc_bubbles": "Bubbles",
+				"ui_kc_color": "Color",
+				"ui_kc_burst_size": "Burst size (%)",
+				"ui_kc_nearby_keys_bounce": "Nearby keys bounce",
+				"ui_kc_glow_around_pressed_keys": "Glow around pressed keys (%)",
+				"ui_kc_music": "Music",
+				"ui_kc_visualizer": "Visualizer",
+				"ui_kc_bars": "Bars",
+				"ui_kc_pine_forest": "Pine forest",
+				"ui_kc_soft_wave": "Soft wave",
+				"ui_kc_position": "Position",
+				"ui_kc_above_the_keyboard": "Above the keyboard",
+				"ui_kc_below_the_keyboard": "Below the keyboard",
+				"ui_kc_height": "Height (%)",
+				"ui_kc_backlight": "Backlight",
+				"ui_kc_off": "Off",
+				"ui_kc_single_color": "Single color",
+				"ui_kc_two_colors": "Two colors",
+				"ui_kc_light_up_pressed_keys": "Light up pressed keys",
+				"ui_kc_ripple_on_key_press": "Ripple on key press",
+				"ui_kc_breathing": "Breathing",
+				"ui_kc_rainbow_wave": "Rainbow wave",
+				"ui_kc_react_to_music": "React to music",
+				"ui_kc_color_1": "Color 1",
+				"ui_kc_color_2": "Color 2",
+				"ui_kc_brightness": "Brightness (%)",
+				"ui_kc_rainbow_base": "Rainbow base",
+				"ui_kc_character_keycaps": "Character keycaps",
+				"ui_kc_esc_key": "Esc key",
+				"ui_kc_cat_paw": "Cat paw",
+				"ui_kc_yellow_duck": "Yellow duck",
+				"ui_kc_red_mushroom": "Red mushroom",
+				"ui_kc_cactus": "Cactus",
+				"ui_kc_planet": "Planet",
+				"ui_kc_heart": "Heart",
+				"ui_kc_little_ghost": "Little ghost",
+				"ui_kc_slime": "Slime",
+				"ui_kc_donut": "Donut",
+				"ui_kc_black_cat": "Black cat",
+				"ui_kc_your_image_3d_shape": "Your image, 3D shape",
+				"ui_kc_your_image_flat_print": "Your image, flat print",
+				"ui_kc_image_for_the_esc_key": "Image for the Esc key",
+				"ui_kc_f1_key": "F1 key",
+				"ui_kc_image_for_the_f1_key": "Image for the F1 key",
+				"ui_kc_f2_key": "F2 key",
+				"ui_kc_image_for_the_f2_key": "Image for the F2 key",
+				"ui_kc_f3_key": "F3 key",
+				"ui_kc_image_for_the_f3_key": "Image for the F3 key",
+				"ui_kc_f4_key": "F4 key",
+				"ui_kc_image_for_the_f4_key": "Image for the F4 key",
+				"ui_kc_delete_key": "Delete key",
+				"ui_kc_image_for_the_delete_key": "Image for the Delete key",
+				"ui_kc_enter_key": "Enter key",
+				"ui_kc_image_for_the_enter_key": "Image for the Enter key",
+				"ui_kc_space_key": "Space key",
+				"ui_kc_image_for_the_space_key": "Image for the Space key",
+				"ui_kc_keyboard_position": "Keyboard position",
+				"ui_kc_right_room_for_icons_on_the_left": "Right, room for icons on the left",
+				"ui_kc_left_room_for_icons_on_the_right": "Left, room for icons on the right",
+				"ui_kc_zoom": "Zoom (%)",
+				"ui_kc_move_horizontally": "Move horizontally",
+				"ui_kc_move_vertically": "Move vertically",
+				"ui_kc_tilt_and_rotate_the_keyboard": "Tilt and rotate the keyboard",
+				"ui_kc_drag_the_keyboard_to_tilt_it": "Drag the keyboard to tilt it",
+				"ui_kc_tilt_back_forward": "Tilt back / forward",
+				"ui_kc_tilt_left_right": "Tilt left / right",
+				"ui_kc_rotate": "Rotate",
+				"ui_kc_background": "Background",
+				"ui_kc_dark_comic": "Dark comic",
+				"ui_kc_light_comic_paper": "Light comic paper",
+				"ui_kc_dusk_plum": "Dusk plum",
+				"ui_kc_night_blue": "Night blue",
+				"ui_kc_deep_moss": "Deep moss",
+				"ui_kc_charcoal": "Charcoal",
+				"ui_kc_fabric_desk": "Fabric desk",
+				"ui_kc_desk_color": "Desk color",
+				"ui_kc_your_background_image": "Your background image",
+				"ui_kc_show_cable": "Show cable",
+				"ui_kc_performance": "Performance",
+				"ui_kc_max_fps_while_typing": "Max FPS while typing",
+				"ui_kc_render_scale": "Render scale (%)",
+				"ui_kc_shadows": "Shadows"
+			},
+			"vi-vn": {
+				"ui_kc_use_these_settings_turn_off_to_use_studio": "Chỉnh ngay tại đây (tắt để dùng Studio)",
+				"ui_kc_look": "Phong cách",
+				"ui_kc_realistic_3d": "3D thật",
+				"ui_kc_black_and_white_cartoon": "Hoạt hình trắng đen",
+				"ui_kc_smiley_on_the_space_key": "Mặt cười trên phím Space",
+				"ui_kc_keycap": "Keycap",
+				"ui_kc_color_set": "Bộ màu",
+				"ui_kc_match_the_look": "Theo phong cách",
+				"ui_kc_black_to_pink": "F99 Pro đen hồng",
+				"ui_kc_comic_black_and_white": "Trắng đen truyện tranh",
+				"ui_kc_white_and_gray": "F99 trắng xám",
+				"ui_kc_blue_and_purple": "F99 xanh tím",
+				"ui_kc_smoky_black": "Đen khói",
+				"ui_kc_matcha": "Matcha",
+				"ui_kc_sakura": "Sakura",
+				"ui_kc_retro_computer": "Máy tính cũ",
+				"ui_kc_custom_colors": "Tự chọn màu",
+				"ui_kc_row_1_color": "Màu hàng 1",
+				"ui_kc_row_2_color": "Màu hàng 2",
+				"ui_kc_row_3_color": "Màu hàng 3",
+				"ui_kc_row_4_color": "Màu hàng 4",
+				"ui_kc_row_5_color": "Màu hàng 5",
+				"ui_kc_row_6_color": "Màu hàng 6",
+				"ui_kc_legend_color": "Màu chữ",
+				"ui_kc_case_color": "Màu vỏ",
+				"ui_kc_keycap_shape": "Dáng keycap",
+				"ui_kc_cherry": "Cherry (giống F99 Pro)",
+				"ui_kc_oem": "OEM",
+				"ui_kc_xda_flat": "XDA phẳng",
+				"ui_kc_sa_tall_round": "SA cao tròn",
+				"ui_kc_material": "Chất liệu",
+				"ui_kc_matte_pbt": "PBT nhám",
+				"ui_kc_glossy_abs": "ABS bóng",
+				"ui_kc_metal": "Kim loại",
+				"ui_kc_pudding_led_glows_through": "Pudding xuyên LED",
+				"ui_kc_legend_position": "Vị trí chữ",
+				"ui_kc_front_edge": "Mép trước",
+				"ui_kc_top_left": "Góc trên trái",
+				"ui_kc_center": "Chính giữa",
+				"ui_kc_image_across_all_keycaps": "Ảnh phủ cả bộ keycap",
+				"ui_kc_key_press_effect": "Hiệu ứng khi nhấn",
+				"ui_kc_style": "Kiểu",
+				"ui_kc_none": "Không",
+				"ui_kc_comic_rays": "Tia truyện tranh",
+				"ui_kc_glow_ring": "Vòng sáng",
+				"ui_kc_glow_ring_and_sparks": "Vòng sáng và tia",
+				"ui_kc_flying_petals": "Cánh hoa bay",
+				"ui_kc_bubbles": "Bong bóng",
+				"ui_kc_color": "Màu",
+				"ui_kc_burst_size": "Độ bung (%)",
+				"ui_kc_nearby_keys_bounce": "Phím kế bên nhún theo",
+				"ui_kc_glow_around_pressed_keys": "Sáng quanh phím khi gõ (%)",
+				"ui_kc_music": "Nhạc",
+				"ui_kc_visualizer": "Dải nhạc",
+				"ui_kc_bars": "Thanh nhạc",
+				"ui_kc_pine_forest": "Rừng thông",
+				"ui_kc_soft_wave": "Sóng mềm",
+				"ui_kc_position": "Vị trí",
+				"ui_kc_above_the_keyboard": "Trên bàn phím",
+				"ui_kc_below_the_keyboard": "Dưới bàn phím",
+				"ui_kc_height": "Độ cao (%)",
+				"ui_kc_backlight": "Đèn nền",
+				"ui_kc_off": "Tắt",
+				"ui_kc_single_color": "Một màu",
+				"ui_kc_two_colors": "Hai màu",
+				"ui_kc_light_up_pressed_keys": "Sáng phím vừa gõ",
+				"ui_kc_ripple_on_key_press": "Gợn sóng khi gõ",
+				"ui_kc_breathing": "Nhịp thở",
+				"ui_kc_rainbow_wave": "Cầu vồng chạy",
+				"ui_kc_react_to_music": "Theo nhạc",
+				"ui_kc_color_1": "Màu 1",
+				"ui_kc_color_2": "Màu 2",
+				"ui_kc_brightness": "Độ sáng (%)",
+				"ui_kc_rainbow_base": "Nền cầu vồng",
+				"ui_kc_character_keycaps": "Keycap nhân vật",
+				"ui_kc_esc_key": "Phím Esc",
+				"ui_kc_cat_paw": "Chân mèo",
+				"ui_kc_yellow_duck": "Vịt vàng",
+				"ui_kc_red_mushroom": "Nấm đỏ",
+				"ui_kc_cactus": "Xương rồng",
+				"ui_kc_planet": "Hành tinh",
+				"ui_kc_heart": "Trái tim",
+				"ui_kc_little_ghost": "Ma nhỏ",
+				"ui_kc_slime": "Slime",
+				"ui_kc_donut": "Donut",
+				"ui_kc_black_cat": "Mèo đen",
+				"ui_kc_your_image_3d_shape": "Ảnh của bạn, khối 3D",
+				"ui_kc_your_image_flat_print": "Ảnh của bạn, in phẳng",
+				"ui_kc_image_for_the_esc_key": "Ảnh cho phím Esc",
+				"ui_kc_f1_key": "Phím F1",
+				"ui_kc_image_for_the_f1_key": "Ảnh cho phím F1",
+				"ui_kc_f2_key": "Phím F2",
+				"ui_kc_image_for_the_f2_key": "Ảnh cho phím F2",
+				"ui_kc_f3_key": "Phím F3",
+				"ui_kc_image_for_the_f3_key": "Ảnh cho phím F3",
+				"ui_kc_f4_key": "Phím F4",
+				"ui_kc_image_for_the_f4_key": "Ảnh cho phím F4",
+				"ui_kc_delete_key": "Phím Delete",
+				"ui_kc_image_for_the_delete_key": "Ảnh cho phím Delete",
+				"ui_kc_enter_key": "Phím Enter",
+				"ui_kc_image_for_the_enter_key": "Ảnh cho phím Enter",
+				"ui_kc_space_key": "Phím Space",
+				"ui_kc_image_for_the_space_key": "Ảnh cho phím Space",
+				"ui_kc_keyboard_position": "Vị trí bàn phím",
+				"ui_kc_right_room_for_icons_on_the_left": "Bên phải, chừa chỗ icon bên trái",
+				"ui_kc_left_room_for_icons_on_the_right": "Bên trái, chừa chỗ icon bên phải",
+				"ui_kc_zoom": "Phóng (%)",
+				"ui_kc_move_horizontally": "Dời ngang",
+				"ui_kc_move_vertically": "Dời dọc",
+				"ui_kc_tilt_and_rotate_the_keyboard": "Nghiêng và xoay bàn phím",
+				"ui_kc_drag_the_keyboard_to_tilt_it": "Kéo chuột lên bàn phím để nghiêng",
+				"ui_kc_tilt_back_forward": "Ngửa ra sau / chúi tới",
+				"ui_kc_tilt_left_right": "Nghiêng trái / phải",
+				"ui_kc_rotate": "Xoay tròn",
+				"ui_kc_background": "Nền",
+				"ui_kc_dark_comic": "Truyện tranh tối",
+				"ui_kc_light_comic_paper": "Truyện tranh giấy sáng",
+				"ui_kc_dusk_plum": "Mận chiều",
+				"ui_kc_night_blue": "Xanh đêm",
+				"ui_kc_deep_moss": "Rêu trầm",
+				"ui_kc_charcoal": "Than khói",
+				"ui_kc_fabric_desk": "Mặt bàn vải (cũ)",
+				"ui_kc_desk_color": "Màu mặt bàn",
+				"ui_kc_your_background_image": "Ảnh nền của bạn",
+				"ui_kc_show_cable": "Hiện dây",
+				"ui_kc_performance": "Hiệu năng",
+				"ui_kc_max_fps_while_typing": "FPS tối đa khi gõ",
+				"ui_kc_render_scale": "Độ nét (%)",
+				"ui_kc_shadows": "Đổ bóng"
 			}
 		}
 	}
