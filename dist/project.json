@@ -1,0 +1,1217 @@
+{
+	"title": "F99 Pro Keycap 3D",
+	"type": "web",
+	"file": "index.html",
+	"preview": "preview.jpg",
+	"description": "Bàn phím 3D nhấn theo phím thật. Chạy F99Bridge.exe để nhận phím và mở Studio.",
+	"tags": [
+		"Technology"
+	],
+	"general": {
+		"supportsaudioprocessing": true,
+		"properties": {
+			"here": {
+				"order": 0,
+				"text": "Chỉnh ngay tại đây (tắt để dùng Studio)",
+				"type": "bool",
+				"value": true
+			},
+			"look": {
+				"order": 1,
+				"text": "Phong cách",
+				"type": "combo",
+				"value": "ink",
+				"options": [
+					{
+						"label": "3D thật",
+						"value": "real"
+					},
+					{
+						"label": "Hoạt hình trắng đen",
+						"value": "ink"
+					}
+				],
+				"condition": "here.value == true"
+			},
+			"face": {
+				"order": 2,
+				"text": "Mặt cười trên phím Space",
+				"type": "bool",
+				"value": true,
+				"condition": "here.value == true && look.value == \"ink\""
+			},
+			"g3": {
+				"order": 3,
+				"text": "Keycap",
+				"type": "group",
+				"value": "",
+				"condition": "here.value == true"
+			},
+			"theme": {
+				"order": 4,
+				"text": "Bộ màu",
+				"type": "combo",
+				"value": "auto",
+				"options": [
+					{
+						"label": "Theo phong cách",
+						"value": "auto"
+					},
+					{
+						"label": "F99 Pro đen hồng",
+						"value": "pro"
+					},
+					{
+						"label": "Trắng đen truyện tranh",
+						"value": "ink"
+					},
+					{
+						"label": "F99 trắng xám",
+						"value": "f99"
+					},
+					{
+						"label": "F99 xanh tím",
+						"value": "blue"
+					},
+					{
+						"label": "Đen khói",
+						"value": "night"
+					},
+					{
+						"label": "Matcha",
+						"value": "matcha"
+					},
+					{
+						"label": "Sakura",
+						"value": "sakura"
+					},
+					{
+						"label": "Máy tính cũ",
+						"value": "retro"
+					},
+					{
+						"label": "Tự chọn màu",
+						"value": "custom"
+					}
+				],
+				"condition": "here.value == true"
+			},
+			"row0": {
+				"order": 5,
+				"text": "Màu hàng 1",
+				"type": "color",
+				"value": "0.1725 0.1686 0.1843",
+				"condition": "here.value == true && theme.value == \"custom\""
+			},
+			"row1": {
+				"order": 6,
+				"text": "Màu hàng 2",
+				"type": "color",
+				"value": "0.2706 0.2667 0.2980",
+				"condition": "here.value == true && theme.value == \"custom\""
+			},
+			"row2": {
+				"order": 7,
+				"text": "Màu hàng 3",
+				"type": "color",
+				"value": "0.2745 0.2392 0.2941",
+				"condition": "here.value == true && theme.value == \"custom\""
+			},
+			"row3": {
+				"order": 8,
+				"text": "Màu hàng 4",
+				"type": "color",
+				"value": "0.6588 0.3725 0.4902",
+				"condition": "here.value == true && theme.value == \"custom\""
+			},
+			"row4": {
+				"order": 9,
+				"text": "Màu hàng 5",
+				"type": "color",
+				"value": "0.8667 0.5961 0.6471",
+				"condition": "here.value == true && theme.value == \"custom\""
+			},
+			"row5": {
+				"order": 10,
+				"text": "Màu hàng 6",
+				"type": "color",
+				"value": "0.8902 0.6980 0.7608",
+				"condition": "here.value == true && theme.value == \"custom\""
+			},
+			"legend": {
+				"order": 11,
+				"text": "Màu chữ",
+				"type": "color",
+				"value": "0.9490 0.9020 0.9176",
+				"condition": "here.value == true && theme.value == \"custom\""
+			},
+			"case": {
+				"order": 12,
+				"text": "Màu vỏ",
+				"type": "color",
+				"value": "0.1686 0.1725 0.1843",
+				"condition": "here.value == true && theme.value == \"custom\""
+			},
+			"profile": {
+				"order": 13,
+				"text": "Dáng keycap",
+				"type": "combo",
+				"value": "cherry",
+				"options": [
+					{
+						"label": "Cherry (giống F99 Pro)",
+						"value": "cherry"
+					},
+					{
+						"label": "OEM",
+						"value": "oem"
+					},
+					{
+						"label": "XDA phẳng",
+						"value": "xda"
+					},
+					{
+						"label": "SA cao tròn",
+						"value": "sa"
+					}
+				],
+				"condition": "here.value == true"
+			},
+			"surf": {
+				"order": 14,
+				"text": "Chất liệu",
+				"type": "combo",
+				"value": "pbt",
+				"options": [
+					{
+						"label": "PBT nhám",
+						"value": "pbt"
+					},
+					{
+						"label": "ABS bóng",
+						"value": "abs"
+					},
+					{
+						"label": "Kim loại",
+						"value": "metal"
+					},
+					{
+						"label": "Pudding xuyên LED",
+						"value": "pudding"
+					}
+				],
+				"condition": "here.value == true"
+			},
+			"legendpos": {
+				"order": 15,
+				"text": "Vị trí chữ",
+				"type": "combo",
+				"value": "auto",
+				"options": [
+					{
+						"label": "Theo phong cách",
+						"value": "auto"
+					},
+					{
+						"label": "Mép trước",
+						"value": "f"
+					},
+					{
+						"label": "Góc trên trái",
+						"value": "tl"
+					},
+					{
+						"label": "Chính giữa",
+						"value": "c"
+					}
+				],
+				"condition": "here.value == true"
+			},
+			"boardimg": {
+				"order": 16,
+				"text": "Ảnh phủ cả bộ keycap",
+				"type": "file",
+				"fileType": "image",
+				"value": "",
+				"condition": "here.value == true"
+			},
+			"g17": {
+				"order": 17,
+				"text": "Hiệu ứng khi nhấn",
+				"type": "group",
+				"value": "",
+				"condition": "here.value == true"
+			},
+			"vfx": {
+				"order": 18,
+				"text": "Kiểu",
+				"type": "combo",
+				"value": "auto",
+				"options": [
+					{
+						"label": "Theo phong cách",
+						"value": "auto"
+					},
+					{
+						"label": "Không",
+						"value": "off"
+					},
+					{
+						"label": "Tia truyện tranh",
+						"value": "pop"
+					},
+					{
+						"label": "Vòng sáng",
+						"value": "ring"
+					},
+					{
+						"label": "Vòng sáng và tia",
+						"value": "spark"
+					},
+					{
+						"label": "Cánh hoa bay",
+						"value": "petal"
+					},
+					{
+						"label": "Bong bóng",
+						"value": "bubble"
+					}
+				],
+				"condition": "here.value == true"
+			},
+			"vfxcolor": {
+				"order": 19,
+				"text": "Màu",
+				"type": "color",
+				"value": "1.0000 0.9020 0.8627",
+				"condition": "here.value == true && vfx.value != \"off\""
+			},
+			"vfxsize": {
+				"order": 20,
+				"text": "Độ bung (%)",
+				"type": "slider",
+				"min": 40,
+				"max": 200,
+				"value": 100,
+				"fraction": false,
+				"condition": "here.value == true && vfx.value != \"off\""
+			},
+			"push": {
+				"order": 21,
+				"text": "Phím kế bên nhún theo",
+				"type": "bool",
+				"value": true,
+				"condition": "here.value == true"
+			},
+			"glow": {
+				"order": 22,
+				"text": "Sáng quanh phím khi gõ (%)",
+				"type": "slider",
+				"min": 0,
+				"max": 150,
+				"value": 40,
+				"fraction": false,
+				"condition": "here.value == true"
+			},
+			"g23": {
+				"order": 23,
+				"text": "Nhạc",
+				"type": "group",
+				"value": "",
+				"condition": "here.value == true"
+			},
+			"music": {
+				"order": 24,
+				"text": "Dải nhạc",
+				"type": "combo",
+				"value": "bars",
+				"options": [
+					{
+						"label": "Không",
+						"value": "off"
+					},
+					{
+						"label": "Thanh nhạc",
+						"value": "bars"
+					},
+					{
+						"label": "Rừng thông",
+						"value": "forest"
+					},
+					{
+						"label": "Sóng mềm",
+						"value": "wave"
+					}
+				],
+				"condition": "here.value == true"
+			},
+			"musicpos": {
+				"order": 25,
+				"text": "Vị trí",
+				"type": "combo",
+				"value": "top",
+				"options": [
+					{
+						"label": "Trên bàn phím",
+						"value": "top"
+					},
+					{
+						"label": "Dưới bàn phím",
+						"value": "bottom"
+					}
+				],
+				"condition": "here.value == true && music.value != \"off\""
+			},
+			"musicsize": {
+				"order": 26,
+				"text": "Độ cao (%)",
+				"type": "slider",
+				"min": 30,
+				"max": 100,
+				"value": 100,
+				"fraction": false,
+				"condition": "here.value == true && music.value != \"off\""
+			},
+			"g27": {
+				"order": 27,
+				"text": "Đèn nền",
+				"type": "group",
+				"value": "",
+				"condition": "here.value == true"
+			},
+			"led": {
+				"order": 28,
+				"text": "Kiểu",
+				"type": "combo",
+				"value": "react",
+				"options": [
+					{
+						"label": "Tắt",
+						"value": "off"
+					},
+					{
+						"label": "Một màu",
+						"value": "static"
+					},
+					{
+						"label": "Hai màu",
+						"value": "gradient"
+					},
+					{
+						"label": "Sáng phím vừa gõ",
+						"value": "react"
+					},
+					{
+						"label": "Gợn sóng khi gõ",
+						"value": "ripple"
+					},
+					{
+						"label": "Nhịp thở",
+						"value": "breath"
+					},
+					{
+						"label": "Cầu vồng chạy",
+						"value": "wave"
+					},
+					{
+						"label": "Theo nhạc",
+						"value": "audio"
+					}
+				],
+				"condition": "here.value == true"
+			},
+			"led1": {
+				"order": 29,
+				"text": "Màu 1",
+				"type": "color",
+				"value": "1.0000 0.8275 0.7686",
+				"condition": "here.value == true && led.value != \"off\""
+			},
+			"led2": {
+				"order": 30,
+				"text": "Màu 2",
+				"type": "color",
+				"value": "1.0000 0.7529 0.8000",
+				"condition": "here.value == true && led.value != \"off\""
+			},
+			"ledb": {
+				"order": 31,
+				"text": "Độ sáng (%)",
+				"type": "slider",
+				"min": 0,
+				"max": 250,
+				"value": 50,
+				"fraction": false,
+				"condition": "here.value == true && led.value != \"off\""
+			},
+			"rain": {
+				"order": 32,
+				"text": "Nền cầu vồng",
+				"type": "bool",
+				"value": false,
+				"condition": "here.value == true && led.value != \"off\""
+			},
+			"g33": {
+				"order": 33,
+				"text": "Keycap nhân vật",
+				"type": "group",
+				"value": "",
+				"condition": "here.value == true"
+			},
+			"kescape": {
+				"order": 34,
+				"text": "Phím Esc",
+				"type": "combo",
+				"value": "none",
+				"options": [
+					{
+						"label": "Không",
+						"value": "none"
+					},
+					{
+						"label": "Chân mèo",
+						"value": "paw"
+					},
+					{
+						"label": "Vịt vàng",
+						"value": "duck"
+					},
+					{
+						"label": "Nấm đỏ",
+						"value": "mushroom"
+					},
+					{
+						"label": "Xương rồng",
+						"value": "cactus"
+					},
+					{
+						"label": "Hành tinh",
+						"value": "planet"
+					},
+					{
+						"label": "Trái tim",
+						"value": "heart"
+					},
+					{
+						"label": "Ma nhỏ",
+						"value": "ghost"
+					},
+					{
+						"label": "Slime",
+						"value": "slime"
+					},
+					{
+						"label": "Donut",
+						"value": "donut"
+					},
+					{
+						"label": "Mèo đen",
+						"value": "cat"
+					},
+					{
+						"label": "Ảnh của bạn, khối 3D",
+						"value": "puff"
+					},
+					{
+						"label": "Ảnh của bạn, in phẳng",
+						"value": "print"
+					}
+				],
+				"condition": "here.value == true"
+			},
+			"kescapeimg": {
+				"order": 35,
+				"text": "Ảnh cho phím Esc",
+				"type": "file",
+				"fileType": "image",
+				"value": "",
+				"condition": "here.value == true && (kescape.value == \"puff\" || kescape.value == \"print\")"
+			},
+			"kf1": {
+				"order": 36,
+				"text": "Phím F1",
+				"type": "combo",
+				"value": "none",
+				"options": [
+					{
+						"label": "Không",
+						"value": "none"
+					},
+					{
+						"label": "Chân mèo",
+						"value": "paw"
+					},
+					{
+						"label": "Vịt vàng",
+						"value": "duck"
+					},
+					{
+						"label": "Nấm đỏ",
+						"value": "mushroom"
+					},
+					{
+						"label": "Xương rồng",
+						"value": "cactus"
+					},
+					{
+						"label": "Hành tinh",
+						"value": "planet"
+					},
+					{
+						"label": "Trái tim",
+						"value": "heart"
+					},
+					{
+						"label": "Ma nhỏ",
+						"value": "ghost"
+					},
+					{
+						"label": "Slime",
+						"value": "slime"
+					},
+					{
+						"label": "Donut",
+						"value": "donut"
+					},
+					{
+						"label": "Mèo đen",
+						"value": "cat"
+					},
+					{
+						"label": "Ảnh của bạn, khối 3D",
+						"value": "puff"
+					},
+					{
+						"label": "Ảnh của bạn, in phẳng",
+						"value": "print"
+					}
+				],
+				"condition": "here.value == true"
+			},
+			"kf1img": {
+				"order": 37,
+				"text": "Ảnh cho phím F1",
+				"type": "file",
+				"fileType": "image",
+				"value": "",
+				"condition": "here.value == true && (kf1.value == \"puff\" || kf1.value == \"print\")"
+			},
+			"kf2": {
+				"order": 38,
+				"text": "Phím F2",
+				"type": "combo",
+				"value": "none",
+				"options": [
+					{
+						"label": "Không",
+						"value": "none"
+					},
+					{
+						"label": "Chân mèo",
+						"value": "paw"
+					},
+					{
+						"label": "Vịt vàng",
+						"value": "duck"
+					},
+					{
+						"label": "Nấm đỏ",
+						"value": "mushroom"
+					},
+					{
+						"label": "Xương rồng",
+						"value": "cactus"
+					},
+					{
+						"label": "Hành tinh",
+						"value": "planet"
+					},
+					{
+						"label": "Trái tim",
+						"value": "heart"
+					},
+					{
+						"label": "Ma nhỏ",
+						"value": "ghost"
+					},
+					{
+						"label": "Slime",
+						"value": "slime"
+					},
+					{
+						"label": "Donut",
+						"value": "donut"
+					},
+					{
+						"label": "Mèo đen",
+						"value": "cat"
+					},
+					{
+						"label": "Ảnh của bạn, khối 3D",
+						"value": "puff"
+					},
+					{
+						"label": "Ảnh của bạn, in phẳng",
+						"value": "print"
+					}
+				],
+				"condition": "here.value == true"
+			},
+			"kf2img": {
+				"order": 39,
+				"text": "Ảnh cho phím F2",
+				"type": "file",
+				"fileType": "image",
+				"value": "",
+				"condition": "here.value == true && (kf2.value == \"puff\" || kf2.value == \"print\")"
+			},
+			"kf3": {
+				"order": 40,
+				"text": "Phím F3",
+				"type": "combo",
+				"value": "none",
+				"options": [
+					{
+						"label": "Không",
+						"value": "none"
+					},
+					{
+						"label": "Chân mèo",
+						"value": "paw"
+					},
+					{
+						"label": "Vịt vàng",
+						"value": "duck"
+					},
+					{
+						"label": "Nấm đỏ",
+						"value": "mushroom"
+					},
+					{
+						"label": "Xương rồng",
+						"value": "cactus"
+					},
+					{
+						"label": "Hành tinh",
+						"value": "planet"
+					},
+					{
+						"label": "Trái tim",
+						"value": "heart"
+					},
+					{
+						"label": "Ma nhỏ",
+						"value": "ghost"
+					},
+					{
+						"label": "Slime",
+						"value": "slime"
+					},
+					{
+						"label": "Donut",
+						"value": "donut"
+					},
+					{
+						"label": "Mèo đen",
+						"value": "cat"
+					},
+					{
+						"label": "Ảnh của bạn, khối 3D",
+						"value": "puff"
+					},
+					{
+						"label": "Ảnh của bạn, in phẳng",
+						"value": "print"
+					}
+				],
+				"condition": "here.value == true"
+			},
+			"kf3img": {
+				"order": 41,
+				"text": "Ảnh cho phím F3",
+				"type": "file",
+				"fileType": "image",
+				"value": "",
+				"condition": "here.value == true && (kf3.value == \"puff\" || kf3.value == \"print\")"
+			},
+			"kf4": {
+				"order": 42,
+				"text": "Phím F4",
+				"type": "combo",
+				"value": "none",
+				"options": [
+					{
+						"label": "Không",
+						"value": "none"
+					},
+					{
+						"label": "Chân mèo",
+						"value": "paw"
+					},
+					{
+						"label": "Vịt vàng",
+						"value": "duck"
+					},
+					{
+						"label": "Nấm đỏ",
+						"value": "mushroom"
+					},
+					{
+						"label": "Xương rồng",
+						"value": "cactus"
+					},
+					{
+						"label": "Hành tinh",
+						"value": "planet"
+					},
+					{
+						"label": "Trái tim",
+						"value": "heart"
+					},
+					{
+						"label": "Ma nhỏ",
+						"value": "ghost"
+					},
+					{
+						"label": "Slime",
+						"value": "slime"
+					},
+					{
+						"label": "Donut",
+						"value": "donut"
+					},
+					{
+						"label": "Mèo đen",
+						"value": "cat"
+					},
+					{
+						"label": "Ảnh của bạn, khối 3D",
+						"value": "puff"
+					},
+					{
+						"label": "Ảnh của bạn, in phẳng",
+						"value": "print"
+					}
+				],
+				"condition": "here.value == true"
+			},
+			"kf4img": {
+				"order": 43,
+				"text": "Ảnh cho phím F4",
+				"type": "file",
+				"fileType": "image",
+				"value": "",
+				"condition": "here.value == true && (kf4.value == \"puff\" || kf4.value == \"print\")"
+			},
+			"kdelete": {
+				"order": 44,
+				"text": "Phím Delete",
+				"type": "combo",
+				"value": "none",
+				"options": [
+					{
+						"label": "Không",
+						"value": "none"
+					},
+					{
+						"label": "Chân mèo",
+						"value": "paw"
+					},
+					{
+						"label": "Vịt vàng",
+						"value": "duck"
+					},
+					{
+						"label": "Nấm đỏ",
+						"value": "mushroom"
+					},
+					{
+						"label": "Xương rồng",
+						"value": "cactus"
+					},
+					{
+						"label": "Hành tinh",
+						"value": "planet"
+					},
+					{
+						"label": "Trái tim",
+						"value": "heart"
+					},
+					{
+						"label": "Ma nhỏ",
+						"value": "ghost"
+					},
+					{
+						"label": "Slime",
+						"value": "slime"
+					},
+					{
+						"label": "Donut",
+						"value": "donut"
+					},
+					{
+						"label": "Mèo đen",
+						"value": "cat"
+					},
+					{
+						"label": "Ảnh của bạn, khối 3D",
+						"value": "puff"
+					},
+					{
+						"label": "Ảnh của bạn, in phẳng",
+						"value": "print"
+					}
+				],
+				"condition": "here.value == true"
+			},
+			"kdeleteimg": {
+				"order": 45,
+				"text": "Ảnh cho phím Delete",
+				"type": "file",
+				"fileType": "image",
+				"value": "",
+				"condition": "here.value == true && (kdelete.value == \"puff\" || kdelete.value == \"print\")"
+			},
+			"kenter": {
+				"order": 46,
+				"text": "Phím Enter",
+				"type": "combo",
+				"value": "none",
+				"options": [
+					{
+						"label": "Không",
+						"value": "none"
+					},
+					{
+						"label": "Chân mèo",
+						"value": "paw"
+					},
+					{
+						"label": "Vịt vàng",
+						"value": "duck"
+					},
+					{
+						"label": "Nấm đỏ",
+						"value": "mushroom"
+					},
+					{
+						"label": "Xương rồng",
+						"value": "cactus"
+					},
+					{
+						"label": "Hành tinh",
+						"value": "planet"
+					},
+					{
+						"label": "Trái tim",
+						"value": "heart"
+					},
+					{
+						"label": "Ma nhỏ",
+						"value": "ghost"
+					},
+					{
+						"label": "Slime",
+						"value": "slime"
+					},
+					{
+						"label": "Donut",
+						"value": "donut"
+					},
+					{
+						"label": "Mèo đen",
+						"value": "cat"
+					},
+					{
+						"label": "Ảnh của bạn, khối 3D",
+						"value": "puff"
+					},
+					{
+						"label": "Ảnh của bạn, in phẳng",
+						"value": "print"
+					}
+				],
+				"condition": "here.value == true"
+			},
+			"kenterimg": {
+				"order": 47,
+				"text": "Ảnh cho phím Enter",
+				"type": "file",
+				"fileType": "image",
+				"value": "",
+				"condition": "here.value == true && (kenter.value == \"puff\" || kenter.value == \"print\")"
+			},
+			"kspace": {
+				"order": 48,
+				"text": "Phím Space",
+				"type": "combo",
+				"value": "none",
+				"options": [
+					{
+						"label": "Không",
+						"value": "none"
+					},
+					{
+						"label": "Chân mèo",
+						"value": "paw"
+					},
+					{
+						"label": "Vịt vàng",
+						"value": "duck"
+					},
+					{
+						"label": "Nấm đỏ",
+						"value": "mushroom"
+					},
+					{
+						"label": "Xương rồng",
+						"value": "cactus"
+					},
+					{
+						"label": "Hành tinh",
+						"value": "planet"
+					},
+					{
+						"label": "Trái tim",
+						"value": "heart"
+					},
+					{
+						"label": "Ma nhỏ",
+						"value": "ghost"
+					},
+					{
+						"label": "Slime",
+						"value": "slime"
+					},
+					{
+						"label": "Donut",
+						"value": "donut"
+					},
+					{
+						"label": "Mèo đen",
+						"value": "cat"
+					},
+					{
+						"label": "Ảnh của bạn, khối 3D",
+						"value": "puff"
+					},
+					{
+						"label": "Ảnh của bạn, in phẳng",
+						"value": "print"
+					}
+				],
+				"condition": "here.value == true"
+			},
+			"kspaceimg": {
+				"order": 49,
+				"text": "Ảnh cho phím Space",
+				"type": "file",
+				"fileType": "image",
+				"value": "",
+				"condition": "here.value == true && (kspace.value == \"puff\" || kspace.value == \"print\")"
+			},
+			"g50": {
+				"order": 50,
+				"text": "Vị trí",
+				"type": "group",
+				"value": "",
+				"condition": "here.value == true"
+			},
+			"layout": {
+				"order": 51,
+				"text": "Vị trí bàn phím",
+				"type": "combo",
+				"value": "right",
+				"options": [
+					{
+						"label": "Bên phải, chừa chỗ icon bên trái",
+						"value": "right"
+					},
+					{
+						"label": "Chính giữa",
+						"value": "center"
+					},
+					{
+						"label": "Bên trái, chừa chỗ icon bên phải",
+						"value": "left"
+					}
+				],
+				"condition": "here.value == true"
+			},
+			"zoom": {
+				"order": 52,
+				"text": "Phóng (%)",
+				"type": "slider",
+				"min": 40,
+				"max": 250,
+				"value": 100,
+				"fraction": false,
+				"condition": "here.value == true"
+			},
+			"posx": {
+				"order": 53,
+				"text": "Dời ngang",
+				"type": "slider",
+				"min": -60,
+				"max": 60,
+				"value": 0,
+				"fraction": false,
+				"condition": "here.value == true"
+			},
+			"posy": {
+				"order": 54,
+				"text": "Dời dọc",
+				"type": "slider",
+				"min": -60,
+				"max": 60,
+				"value": 0,
+				"fraction": false,
+				"condition": "here.value == true"
+			},
+			"g55": {
+				"order": 55,
+				"text": "Nghiêng và xoay bàn phím",
+				"type": "group",
+				"value": "",
+				"condition": "here.value == true"
+			},
+			"drag": {
+				"order": 56,
+				"text": "Kéo chuột lên bàn phím để nghiêng",
+				"type": "bool",
+				"value": true,
+				"condition": "here.value == true"
+			},
+			"tilt": {
+				"order": 57,
+				"text": "Ngửa ra sau / chúi tới",
+				"type": "slider",
+				"min": -65,
+				"max": 65,
+				"value": 0,
+				"fraction": false,
+				"condition": "here.value == true"
+			},
+			"lean": {
+				"order": 58,
+				"text": "Nghiêng trái / phải",
+				"type": "slider",
+				"min": -65,
+				"max": 65,
+				"value": 0,
+				"fraction": false,
+				"condition": "here.value == true"
+			},
+			"spin": {
+				"order": 59,
+				"text": "Xoay tròn",
+				"type": "slider",
+				"min": -180,
+				"max": 180,
+				"value": 0,
+				"fraction": false,
+				"condition": "here.value == true"
+			},
+			"g60": {
+				"order": 60,
+				"text": "Nền",
+				"type": "group",
+				"value": "",
+				"condition": "here.value == true"
+			},
+			"bg": {
+				"order": 61,
+				"text": "Nền",
+				"type": "combo",
+				"value": "auto",
+				"options": [
+					{
+						"label": "Theo phong cách",
+						"value": "auto"
+					},
+					{
+						"label": "Truyện tranh tối",
+						"value": "ink"
+					},
+					{
+						"label": "Truyện tranh giấy sáng",
+						"value": "paper"
+					},
+					{
+						"label": "Mận chiều",
+						"value": "plum"
+					},
+					{
+						"label": "Xanh đêm",
+						"value": "navy"
+					},
+					{
+						"label": "Rêu trầm",
+						"value": "moss"
+					},
+					{
+						"label": "Than khói",
+						"value": "smoke"
+					},
+					{
+						"label": "Mặt bàn vải (cũ)",
+						"value": "desk"
+					}
+				],
+				"condition": "here.value == true"
+			},
+			"desk": {
+				"order": 62,
+				"text": "Màu mặt bàn",
+				"type": "color",
+				"value": "0.8510 0.8314 0.8275",
+				"condition": "here.value == true && bg.value == \"desk\""
+			},
+			"deskimg": {
+				"order": 63,
+				"text": "Ảnh nền của bạn",
+				"type": "file",
+				"fileType": "image",
+				"value": "",
+				"condition": "here.value == true"
+			},
+			"cable": {
+				"order": 64,
+				"text": "Hiện dây",
+				"type": "bool",
+				"value": false,
+				"condition": "here.value == true"
+			},
+			"gperf": {
+				"order": 65,
+				"text": "Hiệu năng",
+				"type": "group",
+				"value": ""
+			},
+			"fpslimit": {
+				"order": 66,
+				"text": "FPS tối đa khi gõ",
+				"type": "slider",
+				"min": 30,
+				"max": 165,
+				"value": 165,
+				"fraction": false
+			},
+			"renderscale": {
+				"order": 67,
+				"text": "Độ nét (%)",
+				"type": "slider",
+				"min": 50,
+				"max": 150,
+				"value": 100,
+				"fraction": false
+			},
+			"shadows": {
+				"order": 68,
+				"text": "Đổ bóng",
+				"type": "bool",
+				"value": true
+			}
+		}
+	}
+}

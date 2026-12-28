@@ -1,0 +1,2 @@
+Thả ảnh (PNG, JPG, WEBP) hoặc model keycap (GLB, GLTF gộp 1 file, STL, OBJ) vào thư mục này.
+Mở Studio, chọn phím, vào mục "Kho keycap của bạn" rồi bấm Làm mới.
