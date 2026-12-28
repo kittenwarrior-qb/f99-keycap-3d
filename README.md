@@ -6,6 +6,10 @@ Hình nền Wallpaper Engine: bàn phím cơ 3D 99 phím có núm xoay, nhún th
 
 ![Xem trước](dist/preview.jpg)
 
+**[Subscribe trên Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3864939485)**: cài nhanh nhất, có dải nhạc và cột cài đặt tiếng Anh, tiếng Việt. Bản này không nhún theo bàn phím thật; muốn có thì cài bản đầy đủ bên dưới.
+
+*Get it on [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3864939485) (no real key reaction), or install the full version from [Releases](https://github.com/kittenwarrior-qb/f99-keycap-3d/releases).*
+
 ## Có gì
 
 - Phím lún và nảy theo phím thật (cần F99Bridge), bấm chuột vào phím cũng được
